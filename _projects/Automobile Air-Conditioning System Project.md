@@ -21,7 +21,7 @@ Using a conventional vapor-compression refrigeration cycle consisting of a compr
 
 **Fixed Design Requirements:** 
 
-![Fixed Design Requirements](/assets/images/design-requirements.png)
+![Fixed Design Requirements](/Portfolio/assets/images/design-requirements.png)
 
 **Assumptions:** 
 - Steady-state operation.
@@ -168,7 +168,7 @@ The actual compressor outlet enthalpy exceeds the ideal isentropic outlet enthal
 
 **R-1234yf State Properties**
 
-![Thermodynamic States Table](/assets/images/thermo-states-table.png)
+![Thermodynamic States Table](/Portfolio/assets/images/thermo-states-table.png)
 
 **Note:** Property-table interpolation was not required because the specified evaporator and condenser saturation temperatures were directly available in the R-1234yf property tables, and the isentropic compressor outlet state fell within the saturation dome.
 
@@ -243,7 +243,7 @@ V̇<sub>1</sub> = 11.67 m<sup>3</sup>/h
   × 100%
 </p>
 
-![Comparison Table](/assets/images/thermo-comparison-tables.png)
+![Comparison Table](/Portfolio/assets/images/thermo-comparison-tables.png)
 
 **Required Compressor Displacement**
 
