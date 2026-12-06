@@ -243,8 +243,6 @@ V̇<sub>1</sub> = 11.67 m<sup>3</sup>/h
   × 100%
 </p>
 
-![Comparison Table](/Portfolio/assets/images/thermo-comparison-tables.png)
-
 **Required Compressor Displacement**
 
 The compressor inlet volumetric flow rate is related to compressor displacement by:
@@ -283,22 +281,10 @@ Assuming constant compressor rotational speed and volumetric efficiency:
   = 1.1452
 </p>
 
-Therefore, a 14.52% increase in compressor displacement is required to maintain the same cooling capacity.
+![Comparison Table](/Portfolio/assets/images/thermo-comparison-tables.png)
 
-Despite maintaining the same cooling capacity and operating temperatures, the conversion from R-134a to R-1234yf introduces several changes to system performance and component requirements.
+**Engineering Discussion**
 
-**Compressor:** The 25.18% reduction in refrigeration effect requires a 33.65% increase in refrigerant mass flow rate to maintain the same cooling capacity. As a result, the compressor inlet volumetric flow rate increases by 14.52%, requiring a corresponding increase in compressor displacement, assuming constant rotational speed and volumetric efficiency.
+Although cooling capacity and operating temperatures remain constant, converting from R-134a to R-1234yf requires several component considerations. The 33.65% increase in mass flow rate and 14.52% increase in inlet volumetric flow rate require greater compressor displacement. The expansion valve may need resizing or recalibration due to changes in refrigerant flow and operating pressures, while the 2.29% increase in condenser heat rejection may require improved airflow or heat-transfer capacity.
 
-**Expansion Valve:** The expansion valve may require resizing or recalibration to accommodate the 33.65% increase in refrigerant mass flow rate, the 0.104 bar increase in evaporator pressure, and the 0.169 bar decrease in condenser pressure. These changes affect the pressure differential across the expansion valve and its ability to regulate refrigerant flow while maintaining the specified cooling capacity and evaporator temperature.
-
-**Condenser:** The 2.29% increase in condenser heat rejection may require improvements to condenser heat-transfer capacity or airflow to maintain the specified operating temperature of 50°C.
-
-**System Efficiency:** Despite a 4.12% reduction in compressor pressure ratio, compressor power increases by 10.61%, resulting in a 9.64% decrease in cooling COP. Therefore, the R-1234yf system requires more energy to provide the same cooling capacity.
-
-Overall, the results demonstrate that converting to R-1234yf requires consideration of component sizing, operating pressures, and energy consumption rather than a direct refrigerant substitution.
-
-**Note from assignment** This is a simplified thermodynamic comparison. Actual automobile air-conditioning
-systems include additional effects such as pressure losses, superheat, subcooling, compressor
-maps, variable compressor speed, heat-exchanger approach temperatures, and refrigerant-specific component design. The purpose of this assignment is to isolate the thermodynamic consequences of changing refrigerant under controlled operating conditions.
-
-
+Additionally, compressor power increases by 10.61% and cooling COP decreases by 9.64%, meaning more energy is required to provide the same cooling capacity. Overall, the conversion requires consideration of both component sizing and system efficiency.
