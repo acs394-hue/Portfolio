@@ -166,11 +166,17 @@ h<sub>2</sub> = (388.59 − 366.52)/0.75 + 366.52 = 395.95 kJ/kg
 
 The actual compressor outlet enthalpy exceeds the ideal isentropic outlet enthalpy due to compressor irreversibilities, resulting in increased compressor work input.
 
+The actual compressor outlet temperature is determined using linear interpolation from the R-1234yf superheated vapor table (p. 29) at approximately 13 bar.
+
+T<sub>2</sub> = T<sub>a</sub> + ((h<sub>2</sub> − h<sub>a</sub>)/(h<sub>b</sub> − h<sub>a</sub>))(T<sub>b</sub> − T<sub>a</sub>)
+
+T<sub>2</sub> = 50 + ((395.95 − 392.00)/(398.30 − 392.00))(55 − 50)
+
+T<sub>2</sub> ≈ 53.13°C
+
 **R-1234yf State Properties**
 
 ![Thermodynamic States Table](/Portfolio/assets/images/thermo-states-table.png)
-
-**Note:** Property-table interpolation was not required because the specified evaporator and condenser saturation temperatures were directly available in the R-1234yf property tables, and the isentropic compressor outlet state fell within the saturation dome.
 
 <u><strong>R-1234yf System Performance</strong></u>
 
